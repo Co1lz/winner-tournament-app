@@ -1,0 +1,20 @@
+{
+  "name": "Winner — Tournament Manager",
+  "short_name": "Winner",
+  "description": "Minimalist iOS-inspired league and knockout tournament manager PWA.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
