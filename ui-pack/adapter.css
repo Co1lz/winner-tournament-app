@@ -1,41 +1,48 @@
 /* ==========================================================================
-   Winner Tournament Manager — UI Pack Adapter: 05 Tactical Broadcast
-   Transforms Winner into a sharp emerald-and-gold sports broadcast chrome.
+   Winner Tournament Manager — Custom UI Adapter: Championship Stadium Coral
+   Rounded arena cards, electric coral-to-gold gradients & knockout pills.
    ========================================================================== */
 
 :root {
-  --bg-base: var(--ui-bg);
-  --bg-elevated: #0d131c;
-  --bg-card: var(--ui-surface);
-  --bg-card-2: var(--ui-surface-alt);
-  --bg-input: var(--ui-surface-sunken);
-  --border-subtle: var(--ui-border);
-  --border-strong: var(--ui-border-strong);
+  --bg-base: #0d0f14;
+  --bg-elevated: #12151d;
+  --bg-card: #171a24;
+  --bg-card-2: #202432;
+  --bg-input: #0a0c10;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
 
-  --text-primary: var(--ui-text);
-  --text-secondary: var(--ui-text-muted);
-  --text-muted: var(--ui-text-dim);
+  --text-primary: #ffffff;
+  --text-secondary: #b0b7c7;
+  --text-muted: #737b8f;
 
-  --accent-red: var(--ui-danger);
-  --accent-red-hover: #dc2626;
-  --accent-red-soft: rgba(239, 68, 68, 0.16);
-  --accent-blue: var(--ui-primary);
-  --accent-blue-hover: var(--ui-primary-hover);
-  --accent-blue-soft: rgba(16, 185, 129, 0.16);
-  --accent-green: var(--ui-primary);
-  --accent-green-soft: rgba(16, 185, 129, 0.16);
+  --accent-red: #ff3b5c;
+  --accent-red-hover: #e12d4b;
+  --accent-red-soft: rgba(255, 59, 92, 0.16);
+  --accent-blue: #ff3b5c;
+  --accent-blue-hover: #ff5c77;
+  --accent-blue-soft: rgba(255, 59, 92, 0.16);
+  --accent-green: #ffc83d;
+  --accent-green-soft: rgba(255, 200, 61, 0.16);
 
-  --radius-sm: 3px;
-  --radius-md: 4px;
-  --radius-lg: 6px;
-  --radius-pill: 3px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
 
   --font-sans: var(--ui-font-body);
 }
 
 .top-bar {
-  background: linear-gradient(90deg, #0e1a18 0%, #121822 100%);
-  border-bottom: 2px solid var(--ui-primary);
+  background: rgba(13, 15, 20, 0.92);
+  border-bottom: 1px solid rgba(255, 59, 92, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #ff3b5c, #ffc83d);
+  color: #0d0f14;
+  border-radius: 10px;
 }
 
 .brand-name,
@@ -44,20 +51,19 @@
 .card-title,
 .modal-title {
   font-family: var(--ui-font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 .bottom-nav {
-  background: #0d131c;
-  border-top: 2px solid var(--ui-border-strong);
+  background: rgba(18, 21, 29, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .hero-card {
-  background: #121822;
-  border: 1px solid var(--ui-border-strong);
-  border-left: 4px solid var(--ui-primary);
-  border-radius: 4px;
+  background: linear-gradient(145deg, #1d2130 0%, #141720 100%);
+  border: 1px solid rgba(255, 59, 92, 0.42);
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48), inset 0 4px 0 #ff3b5c;
 }
 
 .match-card,
@@ -67,57 +73,61 @@
 .bracket-match,
 .card,
 .modal {
-  background: #121822;
-  border: 1px solid var(--ui-border-strong);
-  border-top: 2px solid rgba(148, 163, 184, 0.35);
-  border-radius: 4px;
-}
-
-.match-score-pill,
-.kpi-val,
-.bracket-score {
-  font-family: var(--ui-font-mono);
-  font-variant-numeric: tabular-nums;
+  background: #171a24;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36);
 }
 
 .match-score-pill {
-  background: #0a0f16;
-  border: 1px solid rgba(16, 185, 129, 0.48);
-  color: var(--ui-primary);
-  border-radius: 3px;
+  background: linear-gradient(135deg, rgba(255, 59, 92, 0.22), rgba(255, 200, 61, 0.18));
+  border: 1px solid rgba(255, 59, 92, 0.55);
+  color: #ffffff;
+  border-radius: 999px;
+  font-family: var(--ui-font-mono);
 }
 
 .champion-banner {
-  background: linear-gradient(90deg, rgba(245, 158, 11, 0.2), rgba(16, 185, 129, 0.14));
-  border: 1px solid var(--ui-secondary);
-  border-left: 4px solid var(--ui-secondary);
-  border-radius: 4px;
+  background: linear-gradient(120deg, rgba(255, 200, 61, 0.24), rgba(255, 59, 92, 0.2));
+  border: 1.5px solid #ffc83d;
+  border-radius: 16px;
+  box-shadow: 0 0 26px rgba(255, 200, 61, 0.18);
 }
 
 .btn {
+  border-radius: 999px;
   font-family: var(--ui-font-display);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  border-radius: 3px;
+  letter-spacing: 0.03em;
 }
 
 .btn-primary {
-  background: var(--ui-primary);
-  color: #03150e;
+  background: linear-gradient(135deg, #ff3b5c 0%, #ff6b4a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(255, 59, 92, 0.38);
 }
 
 .btn-primary:hover {
-  background: var(--ui-primary-hover);
+  background: linear-gradient(135deg, #ff5c77 0%, #ff825c 100%);
 }
 
 .badge-blue {
-  background: rgba(16, 185, 129, 0.16);
-  color: var(--ui-primary);
-  border-color: rgba(16, 185, 129, 0.45);
+  background: rgba(255, 200, 61, 0.16);
+  color: #ffc83d;
+  border: 1px solid rgba(255, 200, 61, 0.48);
+  border-radius: 999px;
+}
+
+.filter-chip {
+  border-radius: 999px;
 }
 
 .filter-chip.active,
 .nav-btn.active,
 .bottom-nav-btn.active {
-  color: var(--ui-primary);
+  color: #ff3b5c;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #ff3b5c, #ffc83d);
+  border-radius: 999px;
 }

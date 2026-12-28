@@ -1,4 +1,4 @@
-const CACHE_NAME = 'winner-pwa-v2';
+const CACHE_NAME = 'winner-pwa-v3';
 const ASSETS = [
   './',
   './index.html',
