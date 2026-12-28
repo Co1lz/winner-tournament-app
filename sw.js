@@ -1,8 +1,11 @@
-const CACHE_NAME = 'winner-pwa-v1';
+const CACHE_NAME = 'winner-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
   './style.css',
+  './ui-pack/game-ui-base.css',
+  './ui-pack/theme.css',
+  './ui-pack/adapter.css',
   './script.js',
   './manifest.json',
   './icons/icon.svg'
